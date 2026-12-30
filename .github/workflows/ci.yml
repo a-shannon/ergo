@@ -5,6 +5,7 @@ on:
     branches:
       - master
       - develop
+      - 'integration/**'
   pull_request:
     types:
       - opened
